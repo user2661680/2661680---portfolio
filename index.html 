@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Katlego's Portfolio</title>
+</head>
+<body>
+    <h1> Welcome to Katlego's Portfolio</h1>
+    <nav>
+    <ul>
+    <li> <a href = '#' > Home </a> </li>
+    <li> <a href= '#' > Projects </a> </li>
+    <li> <a href=“#”> Contact </a> </li>
+    </ul>
+    </nav>
+    <main>
+    <section>
+    <h2> About Me </h2>
+    <p> Hi, my name is Katlego. I major in Economics and Computer Science and I am 3rd year student at WITS . 
+        I enjoy reading fictional books but have recently got into reading african literature.
+        I do not know how to ride a bicycle but I would like to learn some day.
+        I have lived in Johannesburg my entire life.
+        I like to sleep. </p>
+    </section>
+
+     <article>
+    <h3> Latest Project </h3>
+    <p>  I created a functional meal planning app that allowed users to plan out three meals a day, create a grocery list of items needed for the meals as well as added recipes that a user can follow.</p>
+     </article>
+    </main>
+    <footer>
+     © 2026 2661680 | Built with Semantic HTML
+    </footer>
+    
+</body>
+</html>
